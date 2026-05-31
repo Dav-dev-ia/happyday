@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Una carta de cumpleaños muy especial con temática de Pompompurin llena de amor y calidez.">
+    <title>¡Feliz Cumpleaños! 🍮</title>
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="¡Feliz Cumpleaños!">
+    <meta property="og:description" content="Te envié una sorpresa especial de Pompompurin.">
+    <meta property="og:image" content="assets/pompompurin.svg">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body class="theme-light">
+    <!-- Pantalla de Inicio: Sobre -->
+    <div id="envelope-wrapper" class="envelope-wrapper">
+        <div class="envelope" id="envelope">
+            <div class="envelope__flap"></div>
+            <div class="envelope__body"></div>
+            <div class="envelope__letter">
+                <img src="assets/pom1.jpg" alt="Pompompurin" class="letter-image">
+                <p>¡Tienes una carta especial!</p>
+                <span class="click-hint">Haz clic en el sobre</span>
+            </div>
+        </div>
+    </div>
+
+    <div id="main-app" class="app-container hidden">
+        <header class="header">
+        <figure class="header__logo-container">
+            <img src="assets/pom1.jpg" alt="Pompompurin con un gorrito de fiesta" class="header__logo">
+        </figure>
+        <h1 class="header__title">¡Feliz Cumpleaños!</h1>
+    </header>
+
+    <main class="main-content">
+        <section class="card" aria-labelledby="card-title">
+            <div class="card__body">
+                <h2 id="card-title" class="card__greeting">Para mi querida Raquel</h2>
+                <p class="card__message">
+                    Que tu día esté lleno de abrazos, dulzura y muchas sonrisas. 
+                    Te envío un abrazo gigante envuelto en caramelo y mucho cariño. 
+                    ¡Hoy celebramos tu ternura!
+                </p>
+
+                <!-- Nueva Sección: Galería de Fotos -->
+                <section class="gallery">
+                    <h3 class="gallery__title">Nuestros Recuerdos 📸</h3>
+                    <div class="gallery__grid">
+                        <div class="gallery__item">
+                            <img src="assets/pom1.jpg" alt="Recuerdo 1">
+                        </div>
+                        <div class="gallery__item">
+                            <img src="assets/pom2.jpg" alt="Recuerdo 2">
+                        </div>
+                        <div class="gallery__item">
+                            <img src="assets/pom3.jpg" alt="Recuerdo 3">
+                        </div>
+                    </div>
+                </section>
+
+                <button id="sorpresaBtn" class="btn-primary">¡Haz clic para una sorpresa!</button>
+                
+                <div class="card__share">
+                    <button id="copyBtn" class="btn-secondary">Copiar enlace para compartir</button>
+                    <span id="copyMessage" class="copy-message" aria-live="polite"></span>
+                </div>
+            </div>
+            
+            <div class="card__decorations">
+                <img src="assets/cake.svg" alt="Pastel de cumpleaños" class="decoration decoration--cake">
+                <img src="assets/pom2.jpg" alt="Globo 1" class="decoration decoration--balloon-1 balloon-image">
+                <img src="assets/pom2.jpg" alt="Globo 2" class="decoration decoration--balloon-2 balloon-image">
+                <img src="assets/pom3.jpg" alt="Decoración especial" class="decoration decoration--special-pom balloon-image">
+                <img src="assets/pom2.jpg" alt="Globo 3" class="decoration decoration--balloon-3 balloon-image">
+                <img src="assets/pom2.jpg" alt="Globo 4" class="decoration decoration--balloon-4 balloon-image">
+            </div>
+        </section>
+    </main>
+
+    <!-- Modal para el Deseo Especial -->
+    <div id="modalDeseo" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+        <div class="modal__content">
+            <button class="modal__close" aria-label="Cerrar modal">&times;</button>
+            <h2 id="modal-title">✨ Mi Deseo para Ti ✨</h2>
+            <div id="modal-body" class="modal__body">
+                <!-- El mensaje personalizado se insertará aquí -->
+            </div>
+            <div class="modal__footer">
+                <p>Con mucho amor, Pompompurin 🍮</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio (Oculto) -->
+    <audio id="birthdayAudio" preload="auto">
+        <source src="assets/Axel - Te Voy A Amar.mp3" type="audio/mpeg">
+    </audio>
+
+    <footer class="footer">
+        <p>Hecho con amor y dulzura 🍮</p>
+        <div class="footer__controls">
+            <button id="themeToggle" class="btn-icon" aria-label="Cambiar tema">
+                <span class="icon-theme">🌙</span>
+            </button>
+            <button id="muteBtn" class="btn-icon" aria-label="Activar sonido">
+                <span class="icon-sound">🔈</span>
+            </button>
+        </div>
+    </footer>
+
+    </div> <!-- Cerrar app-container -->
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+</body>
+</html>
