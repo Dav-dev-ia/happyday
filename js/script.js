@@ -135,15 +135,9 @@ function showSurprise(name) {
 
     // 3. Preparar mensaje del modal
     const modalBody = document.getElementById('modal-body');
-    const messages = [
-        `¡${name}, eres una persona increíble! Que todos tus sueños se cumplan hoy y siempre.`,
-        `¡Feliz día, ${name}! Pompompurin te envía un abrazo lleno de pudín y amor.`,
-        `${name}, gracias por brillar tanto. ¡Disfruta tu día al máximo!`,
-        `Que tu vida sea tan dulce como un caramelo y tan cálida como un abrazo de Pompompurin, ${name}.`
-    ];
+    const message = `Que tu vida sea tan dulce como un caramelo y tan cálida como un abrazo de Pompompurin, ${name}.`;
     
-    const randomMsg = messages[Math.floor(Math.random() * messages.length)];
-    modalBody.textContent = randomMsg;
+    modalBody.innerHTML = `<p>${message}</p>`;
 
     playSound();
     toggleModal();
